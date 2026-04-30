@@ -272,34 +272,6 @@ DIF,    DEC  0          / Data word: result placeholder
 
 ---
 
-## 📁 Repository Structure
-
-```
-16-bit-processor-simulator/
-│
-├── README.md                    ← You are here
-│
-├── docs/
-│   ├── COAL_Report_Project.docx ← Full project report
-│   ├── Simulator_Manual.docx    ← Short simulator manual
-│   └── Simulator_User_Manual.docx ← Detailed user manual
-│
-├── presentation/
-│   └── COAL_Presentation.pptx  ← Project presentation slides
-│
-├── simulator/
-│   └── 16bit_simulator.exe      ← Compiled simulator (Windows)
-│
-└── examples/
-    ├── fibonacci.asm
-    ├── alu_operations.asm
-    ├── addressing_modes.asm
-    ├── subroutine_bsa.asm
-    └── mano_style_subtract.asm
-```
-
----
-
 ## 🔧 Memory Specification
 
 | Parameter | Value |
