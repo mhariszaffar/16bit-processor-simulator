@@ -110,6 +110,94 @@ The simulator runs the processor instruction-by-instruction on your desktop with
 
 ---
 
+## 🚀 Installation & Running the Simulator
+
+### Requirements
+
+| Requirement | Details |
+|-------------|---------|
+| OS | Windows 10 / 11 (64-bit) |
+| Installation | ❌ None required |
+| Dependencies | ❌ None — fully standalone EXE |
+
+---
+
+### Step 1 — Download the Simulator
+
+Clone the full repository:
+```bash
+git clone https://github.com/mhariszaffar/16bit-processor-simulator.git
+```
+Or just download the ZIP from GitHub → **Code → Download ZIP**
+
+---
+
+### Step 2 — Launch the Simulator
+
+Navigate to the `simulator/` folder and double-click:
+```
+simulator/16bit_simulator.exe
+```
+> ⚠️ If Windows shows a SmartScreen warning, click **"More info" → "Run anyway"** — this is normal for unsigned EXEs.
+
+---
+
+### Step 3 — Write or Load a Program
+
+**Option A — Type directly:**
+- Click in the **Code Editor** (left panel) and start writing assembly
+
+**Option B — Load a file:**
+- Click **LOAD FILE** and browse to any `.asm` file from the `examples/` folder
+
+**Option C — Use built-in examples:**
+- Click **EXAMPLES** and pick one from the menu (loads instantly)
+
+---
+
+### Step 4 — Assemble the Program
+
+Click the **ASSEMBLE** button.
+
+- ✅ If successful: memory table (centre panel) fills with your instructions
+- ❌ If there's an error: it shows in the Execution Log (bottom-right) in red
+
+---
+
+### Step 5 — Run the Program
+
+You have two modes:
+
+| Button | Action |
+|--------|--------|
+| ▶ **RUN** | Executes the full program at once |
+| **STEP** | Executes one clock cycle at a time — good for debugging |
+| ⏹ **STOP** | Halts execution mid-run |
+| 🔄 **RESET** | Clears all registers and resets PC to 0x000 |
+
+---
+
+### Step 6 — Watch the Output
+
+While running, observe:
+
+- **CPU Registers panel** (top-right) — PC, AC, DR, AR, IR, INPR, OUTR update live. A register **flashes green** when it changes
+- **Main Memory panel** (centre) — see instructions and data in hex + binary + mnemonic
+- **Execution Log** (bottom-right) — full record of every executed instruction
+- **Status dot** (title bar) — 🔵 Idle → 🟢 Running → 🔴 Halted
+
+---
+
+### Quick Start Example (First Run)
+
+1. Open the simulator
+2. Click **EXAMPLES → Mano Style (MIN-SUB)**
+3. Click **ASSEMBLE**
+4. Click **STEP** a few times — watch the AC register change at each step
+5. Click **RUN** to finish — check the result stored at `DIF` in the memory table
+
+---
+
 ## 📝 Assembly Language Syntax
 
 ```asm
