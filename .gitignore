@@ -1,0 +1,30 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Compiled binaries (keep simulator exe but ignore build artifacts)
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+
+# IDE folders
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
