@@ -38,13 +38,13 @@
       <a href="https://github.com/naqi005">github.com/naqi005</a>
     </td>
     <td align="center">
-      <a href="https://github.com/ibrahim-gulzar">
-        <img src="https://github.com/ibrahim-gulzar.png" width="100px;" alt="Ibrahim"/>
+      <a href="https://github.com/ibrahim-gulzar-11">
+        <img src="https://github.com/ibrahim-gulzar-11.png" width="100px;" alt="Ibrahim"/>
         <br />
         <b>Muhammad Ibrahim Gulzar</b>
       </a>
       <br />
-      <a href="https://github.com/ibrahim-gulzar">github.com/ibrahim-gulzar</a>
+      <a href="https://github.com/ibrahim-gulzar-11">github.com/ibrahim-gulzar</a>
     </td>
   </tr>
 </table>
